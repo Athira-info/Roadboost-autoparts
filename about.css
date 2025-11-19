@@ -1,0 +1,310 @@
+/* Reset and Box Model */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html, body {
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body {
+  overflow-x: hidden; /* already present */
+}
+
+html {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Global Variables */
+:root {
+  --primary-bg: #ffffff;
+  --primary-text: #000000;
+  --accent-red: #ff0000;
+  --accent-yellow: #ffa500;
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --dark-red: #cc0000;
+  --transition: all 0.3s ease;
+}
+
+body {
+   font-family: 'Poppins', sans-serif;;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar Links */
+.rb-nav-item a {
+  color: black;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.rb-nav-item a:hover,
+.rb-nav-item a.active {
+  color: #007bff;
+}
+
+/* Hero Section */
+.sec1 {
+  background-image: url(images/AB-3.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 400px;
+  position: relative;
+  font-size: 1.05rem;
+  color: rgb(0, 0, 0);
+}
+
+/* Text Overlay Box */
+.box1 {
+  background-color: rgba(255, 253, 253, 0.644);
+  padding: 2rem;
+  border-radius: 10px;
+}
+.box1 h1{
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.box1 p{
+  text-align:justify;
+  line-height: 1.7;
+  word-spacing: 1px;
+  letter-spacing: 0.3px;
+  margin-bottom: 1rem;
+}
+
+
+
+/* Mission Section */
+.mission-section {
+  background-color: var(--accent-yellow);
+  color: var(--primary-text);
+  text-align: justify;
+}
+.mission-section h2 {
+  font-weight: bold;
+  font-size: 2rem;
+  color: var(--primary-text);
+}
+
+/* Text Padding */
+.text-section {
+  padding: 40px;
+}
+
+/* Carousel */
+.carousel-section img {
+  border-radius: 10px;
+  max-height: 400px;
+  object-fit: cover;
+  width: 100%;
+}
+.carousel-section {
+  overflow: hidden; /* prevent carousel overflow */
+}
+
+.carousel-inner,
+.carousel-item img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* Core Values Section */
+.core-values-section {
+  background: url('images/AB13.jpeg') no-repeat center center/cover;
+  position: relative;
+  padding: 80px 0;
+  font-family: 'Poppins', sans-serif;;
+  overflow: visible; /* allow full height layout */
+}
+/* .row.g-4 > .col-md-4 {
+  display: flex;
+} */
+#core-values h2 {
+  font-weight: 800; /* Extra bold */
+  font-size: 2.5rem; /* Optional: enlarge for impact */
+  letter-spacing: 0.5px;
+  font-family:'Poppins', sans-serif; ; /* Optional: slight spacing for clarity */
+}
+
+
+
+/* Value Boxes */
+.value-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #000;
+
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+  min-height: 150px;
+}
+
+
+.value-box:hover {
+  transform: translateY(-5px);
+}
+
+.core-values-section .container {
+  overflow-y: visible !important;
+  max-height: none !important;
+}
+.container {
+  max-width: 100%;
+  
+}
+/* --- Core Values Scrollbar Fix --- */
+/* .core-values-section {
+  overflow: visible;
+} */
+
+.core-values-section .container {
+  overflow: visible !important;
+  max-height: none !important;
+}
+
+.core-values-section .row {
+  flex-wrap: wrap;
+  overflow: visible;
+}
+
+.core-values-section .col-md-4 {
+  display: block !important;
+  overflow: visible;
+}
+
+/* OUR FUTURE VISION */
+/* Future Vision Section */
+.future-vision-section {
+  position: relative;
+  background: url('images/AUTOP\ 19.jpeg') no-repeat center center/cover;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  text-align: center;
+  
+}
+
+.future-vision-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.622); /* semi-transparent black */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.future-vision-section .content {
+  max-width: 800px;
+  z-index: 1;
+}
+
+.future-vision-section h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  margin-top: 60px;
+  color:black;
+}
+
+.future-vision-section p {
+  text-align: center;
+  font-size: 1.1rem;
+  color: black;
+  margin-bottom: 30px;
+}
+.contact-line {
+  text-align: center;
+  margin: 6px 0;
+  font-size: 1.1rem;
+  color: #000;
+}
+
+.contact-line i {
+  margin-right: 8px;
+  color: #000;
+}
+
+.contact-line a {
+  color: #000;
+  text-decoration: underline;
+}
+
+.contact-line a:hover {
+  color: #706f6a;
+}
+
+
+@media (max-width: 576px) {
+  .future-vision-section h2 {
+    margin-top: 20px; /* reduced from 60px */
+  }
+}
+
+
+
+
+
+
+/* Back to Top Styling */
+.back-to-top {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  z-index: 999;
+  background-color: white;
+  border: 2px solid black;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.back-to-top:hover {
+  transform: scale(1.15);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Show button when scrolling */
+.show-scroll {
+  display: flex;
+}
+
+/* Optional animation for arrow */
+.arrow-icon {
+  animation: bounce 1.4s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+
+
+
+

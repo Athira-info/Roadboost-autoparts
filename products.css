@@ -1,0 +1,129 @@
+:root {
+  --primary-bg: #ffffff;
+  --primary-text: #000000;
+  --accent-red: #ff0000;
+  --accent-yellow: #ffa500;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--primary-bg);
+  color: var(--primary-text);
+  margin: 0;
+  padding: 0;
+}
+section {
+  background-color: white;
+}
+
+/*  Brand Section */
+.product-brand-section {
+  background-color: rgba(0, 0, 0, 0.721); /* black with reduced opacity */
+  padding: 60px 0;
+}
+
+.product-brand-section .brand-logo {
+  background-color: #fff;
+  padding: 20px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+
+.product-brand-section .brand-logo:hover {
+    /* background-color: #000000; */
+    box-shadow:  0px 12px 25px rgba(255, 255, 255, 0.4), /* Stronger, larger shadow below */
+                 0px 0px 10px rgba(255, 255, 255, 0.705);
+                background-color: white;
+   transform: scale(1.05);
+}
+
+.product-brand-section .brand-logo img {
+  max-height: 80px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+
+
+/* Product cards */
+
+.section-heading {
+  font-size: 3rem; /* or try 40px */
+  font-weight: bold;
+}
+.p-card {
+  background: var(--primary-bg);
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.p-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.p-card img {
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.p-card h5 {
+  font-weight: 600;
+  margin-top: 12px;
+  color: var(--primary-text);
+}
+
+.p-card p {
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+
+
+
+
+
+/* Back to Top Styling */
+.back-to-top {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  z-index: 999;
+  background-color: white;
+  border: 2px solid black;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.back-to-top:hover {
+  transform: scale(1.15);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Show button when scrolling */
+.show-scroll {
+  display: flex;
+}
+
+/* Optional animation for arrow */
+.arrow-icon {
+  animation: bounce 1.4s infinite;
+}
+
+
